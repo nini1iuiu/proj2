@@ -9,4 +9,4 @@ int main() {
     printf("Creating a new branch is quick and simple.\n");
     return 0;
 }
-// edited by me
+// edited by both - conflict resolved
