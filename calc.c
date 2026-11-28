@@ -6,5 +6,6 @@ int add(int a, int b) {
 
 int main() {
     printf("%d\n", add(1, 2));
+    printf("Creating a new branch is quick.\n");
     return 0;
 }
