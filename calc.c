@@ -6,7 +6,7 @@ int add(int a, int b) {
 
 int main() {
     printf("%d\n", add(1, 2));
-    printf("Creating a new branch is quick.\n");
+    printf("Creating a new branch is quick and simple.\n");
     return 0;
 }
-// edited by partner
+// edited by partner again
